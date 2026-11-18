@@ -1,0 +1,80 @@
+:root {
+  /* Fondo principal de la página */
+  --Alabastro-calido: rgb(248, 245, 240);
+
+  /* Fondo secundario (Sección Soluciones / Métricas) */
+  --Arena-Travertino: rgb(239, 233, 224);
+
+  /*Fondo de tarjetas y Header Desktop*/
+  --Blanco-Puro: rgb(255, 255, 255);
+
+  /* Fondo de Footer y Navbar Vertical Mobile */
+  --Espresso-Arquitectónico: rgb(34, 30, 28);
+
+  /* Fondo de inputs y botones sociales en Footer */
+  --Carbón-calido: rgb(48, 43, 40);
+
+/*--------------------------------------------------------*/
+
+/*Botones*/
+
+
+:root {
+  /* Fondo principal de la página */
+  --Alabastro-calido: rgb(248, 245, 240);
+
+  /* Fondo secundario (Sección Soluciones / Métricas) */
+  --Arena-Travertino: rgb(239, 233, 224);
+
+  /* Fondo de tarjetas y Header Desktop */
+  --Blanco-Puro: rgb(255, 255, 255);
+
+  /* Fondo de Footer y Navbar Vertical Mobile */
+  --Espresso-Arquitectónico: rgb(34, 30, 28);
+
+  /* Fondo de inputs y botones sociales en Footer */
+  --Carbón-calido: rgb(48, 43, 40);
+
+  /*--------------------------------------------------------*/
+
+  /* Botones y Acentos */
+
+  /* Color Primario (Botones, acentos, link activo) */
+  --Terracota-Principal: rgb(184, 92, 56);
+
+  /* Color Primario Oscuro (Gradiente del Banner CTA) */
+  --Arcilla-Profunda: rgb(142, 64, 36);
+
+  /*--------------------------------------------------------*/
+
+  /* Textos */
+
+  /* Texto Principal y Títulos */
+  --Espresso-Oscuro: rgb(34, 30, 28);
+
+  /* Subtítulos del Hero */
+  --Nogal-Oscuro: rgb(58, 49, 44);
+
+  /* Texto de Párrafos y Navegación */
+  --Taupe-Medio: rgb(92, 83, 76);
+
+  /* Texto Secundario en Tarjetas */
+  --Piedra-Grisácea: rgb(105, 95, 87);
+
+  /* Texto Claro en Footer y Sidebar Mobile */
+  --Lino-Claro: rgb(235, 228, 218);
+
+  /* Texto Secundario en Footer */
+  --Arena-Suave: rgb(194, 184, 172);
+}
+
+}
+
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
