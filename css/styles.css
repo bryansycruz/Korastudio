@@ -1,23 +1,27 @@
 :root {
   /* Fondo principal de la página */
   --Alabastro-calido: rgb(248, 245, 240);
-
   /* Fondo secundario (Sección Soluciones / Métricas) */
   --Arena-Travertino: rgb(239, 233, 224);
-
   /*Fondo de tarjetas y Header Desktop*/
   --Blanco-Puro: rgb(255, 255, 255);
-
   /* Fondo de Footer y Navbar Vertical Mobile */
   --Espresso-Arquitectónico: rgb(34, 30, 28);
-
   /* Fondo de inputs y botones sociales en Footer */
   --Carbón-calido: rgb(48, 43, 40);
 
+  --espacio-sm: 1.5rem;
+  --espacio-md: 1rem;
+  --espacio-lg: 2.5rem;
+
+    /* Tipografías */
+  --fuente-titulos: 'Montserrat', sans-serif;
+  --fuente-textos: 'Open Sans', sans-serif;
+  
+  }
 /*--------------------------------------------------------*/
 
 /*Botones*/
-
 
 :root {
   /* Fondo principal de la página */
@@ -68,7 +72,7 @@
   --Arena-Suave: rgb(194, 184, 172);
 }
 
-}
+
 
 
 .material-symbols-outlined {
@@ -78,3 +82,14 @@
   'GRAD' 0,
   'opsz' 24
 }
+
+
+.card-proyecto {
+  background-color: var(--Blanco-Puro);
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(34, 30, 28, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
